@@ -23,13 +23,13 @@ export const dashboardMetrics: DashboardMetrics = {
 
 // Performance trend data for charts
 export const performanceData: PerformanceData[] = [
-  { date: "Jan 2024", performance: 87, feedback: 142, projects: 23 },
-  { date: "Feb 2024", performance: 89, feedback: 156, projects: 28 },
-  { date: "Mar 2024", performance: 85, feedback: 178, projects: 31 },
-  { date: "Apr 2024", performance: 91, feedback: 203, projects: 35 },
-  { date: "May 2024", performance: 88, feedback: 189, projects: 29 },
-  { date: "Jun 2024", performance: 92, feedback: 167, projects: 33 },
-  { date: "Jul 2024", performance: 90, feedback: 195, projects: 38 }
+  { date: "Jan 2025", performance: 87, feedback: 142, projects: 23 },
+  { date: "Feb 2025", performance: 89, feedback: 156, projects: 28 },
+  { date: "Mar 2025", performance: 85, feedback: 178, projects: 31 },
+  { date: "Apr 2025", performance: 91, feedback: 203, projects: 35 },
+  { date: "May 2025", performance: 88, feedback: 189, projects: 29 },
+  { date: "Jun 2025", performance: 92, feedback: 167, projects: 33 },
+  { date: "Jul 2025", performance: 90, feedback: 195, projects: 38 }
 ]
 
 // Mock projects data
