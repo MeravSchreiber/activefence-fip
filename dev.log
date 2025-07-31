@@ -1,0 +1,133 @@
+
+> activefence-fip@0.1.0 dev
+> next dev --turbopack -p 3002
+
+   ▲ Next.js 15.4.5 (Turbopack)
+   - Local:        http://localhost:3002
+   - Network:      http://10.0.0.12:3002
+
+ ✓ Starting...
+ ✓ Ready in 1225ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.6s
+ ⨯ ./src/app/page.tsx:7:1
+Export allFeedback doesn't exist in target module
+[0m [90m  5 |[39m [36mimport[39m { [33mCard[39m[33m,[39m [33mCardContent[39m[33m,[39m [33mCardDescription[39m[33m,[39m [33mCardHeader[39m[33m,[39m [33mCardTitle[39m } [36mfrom[39m [32m"../components/ui/card"[39m
+ [90m  6 |[39m [36mimport[39m { [33mPerformanceChart[39m } [36mfrom[39m [32m"../components/performance-chart"[39m
+[31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m { dashboardMetrics[33m,[39m allFeedback } [36mfrom[39m [32m"../data/mock-data"[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m  8 |[39m
+ [90m  9 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboard[39m() {
+ [90m 10 |[39m   [36mconst[39m recentFeedback [33m=[39m allFeedback[33m.[39mslice([35m0[39m[33m,[39m [35m6[39m)[0m
+
+The export allFeedback was not found in module [project]/src/data/mock-data.ts [app-client] (ecmascript).
+Did you mean to import analyzeFeedback?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+
+./src/app/page.tsx:7:1
+Export allFeedback doesn't exist in target module
+[0m [90m  5 |[39m [36mimport[39m { [33mCard[39m[33m,[39m [33mCardContent[39m[33m,[39m [33mCardDescription[39m[33m,[39m [33mCardHeader[39m[33m,[39m [33mCardTitle[39m } [36mfrom[39m [32m"../components/ui/card"[39m
+ [90m  6 |[39m [36mimport[39m { [33mPerformanceChart[39m } [36mfrom[39m [32m"../components/performance-chart"[39m
+[31m[1m>[22m[39m[90m  7 |[39m [36mimport[39m { dashboardMetrics[33m,[39m allFeedback } [36mfrom[39m [32m"../data/mock-data"[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m  8 |[39m
+ [90m  9 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mDashboard[39m() {
+ [90m 10 |[39m   [36mconst[39m recentFeedback [33m=[39m allFeedback[33m.[39mslice([35m0[39m[33m,[39m [35m6[39m)[0m
+
+The export allFeedback was not found in module [project]/src/data/mock-data.ts [app-ssr] (ecmascript).
+Did you mean to import analyzeFeedback?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 894ms
+ GET / 500 in 4707ms
+ ✓ Compiled /favicon.ico in 301ms
+ GET /favicon.ico 500 in 325ms
+ ✓ Compiled / in 34ms
+ GET / 200 in 661ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 365ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 286ms
+ GET / 200 in 109ms
+ GET / 200 in 132ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 256ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 224ms
+ ✓ Compiled /_not-found/page in 326ms
+ GET /feedback 404 in 382ms
+ GET /feedback 404 in 81ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 247ms
+ GET / 200 in 123ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 222ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 224ms
+ GET /patterns 404 in 36ms
+ GET /patterns 404 in 59ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 231ms
+ GET / 200 in 95ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 224ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 223ms
+ GET / 200 in 36ms
+ GET /vendors 404 in 37ms
+ GET /vendors 404 in 52ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 233ms
+ GET /feedback 404 in 36ms
+ GET /feedback 404 in 48ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 233ms
+ GET /insights 404 in 36ms
+ GET /insights 404 in 47ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 235ms
+ GET /patterns 404 in 38ms
+ GET /patterns 404 in 50ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 225ms
+ GET /settings 404 in 36ms
+ GET /settings 404 in 46ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 238ms
+ GET / 200 in 39ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 244ms
+ GET /vendors 404 in 42ms
+ GET /vendors 404 in 66ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 238ms
+ GET / 200 in 124ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 244ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 224ms
+ GET /patterns 404 in 39ms
+ GET /patterns 404 in 69ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 319ms
+ GET / 200 in 123ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 227ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 236ms
+ ✓ Compiled in 87ms
+ ✓ Compiled in 23ms
+ ✓ Compiled in 55ms
+ GET / 200 in 179ms
+ ✓ Compiled in 31ms
+ GET / 200 in 147ms
+ GET / 200 in 25ms
+ GET / 200 in 159ms
+ GET / 200 in 30ms
+ ✓ Compiled in 96ms
+ ✓ Compiled in 38ms
+ GET / 200 in 150ms
+ GET / 200 in 29ms
+ GET / 200 in 140ms
+ GET / 200 in 38ms
+[?25h
